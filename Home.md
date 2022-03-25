@@ -1,5 +1,6 @@
 # Welcome to the UC-Heartwave-Capstone wiki!
 
-* Check out [Wireframes](https://github.com/amnaomersheikh/UC-Heartwave-Capstone/wiki/Wireframes)here
-* SOP
+* Check out [Wireframes](https://github.com/amnaomersheikh/UC-Heartwave-Capstone/wiki/Wireframes) here
+* Executive summary
 * Design
+* SOP
