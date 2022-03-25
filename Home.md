@@ -2,5 +2,6 @@
 
 * Check out [Wireframes](https://github.com/amnaomersheikh/UC-Heartwave-Capstone/wiki/Wireframes) here
 * Executive summary
-* Design
+* Front end - GUI
+* Backend
 * SOP
